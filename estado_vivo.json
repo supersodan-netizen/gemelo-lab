@@ -3,9 +3,9 @@
  "carteras": {
   "puro": {
    "inicio": "2026-07-05 17:54",
-   "liquido": 958.8287339388719,
+   "liquido": 103.74506439350978,
    "aportado": 2000.0,
-   "pnlAcum": -689.3631859347031,
+   "pnlAcum": -693.3631859347031,
    "pos": {
     "PG": {
      "u": 1.0,
@@ -16,54 +16,30 @@
      "u": 5.0,
      "pm": 27.15999984741211,
      "pmax": 27.459999084472656
+    },
+    "SAN.PA": {
+     "u": 1.0,
+     "pm": 97.94999694824219,
+     "pmax": 97.94999694824219
+    },
+    "COST": {
+     "u": 0.251203,
+     "pm": 1077.06005859375,
+     "pmax": 1077.06005859375
+    },
+    "IBE.MC": {
+     "u": 13.0,
+     "pm": 23.510000228881836,
+     "pmax": 23.510000228881836
+    },
+    "LLY": {
+     "u": 0.127887,
+     "pm": 1376.93994140625,
+     "pmax": 1376.93994140625
     }
    },
    "cooldown": {},
    "operaciones": [
-    {
-     "t": "2026-07-30",
-     "tk": "LLY",
-     "accion": "VENTA",
-     "u": 0.21447,
-     "px": 1157.75244140625,
-     "pnl_pct": -1.57,
-     "motivo": "Trailing stop",
-     "nombre": "Eli Lilly",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-07-30",
-     "tk": "RTX",
-     "accion": "VENTA",
-     "u": 1.0,
-     "px": 209.72500610351562,
-     "pnl_pct": -4.74,
-     "motivo": "Trailing stop",
-     "nombre": "RTX",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-07-30",
-     "tk": "ABBV",
-     "accion": "COMPRA",
-     "u": 1.0,
-     "px": 256.4750061035156,
-     "pnl_pct": 0.0,
-     "motivo": "Score 86",
-     "nombre": "AbbVie",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-07-30",
-     "tk": "6861.T",
-     "accion": "COMPRA",
-     "u": 0.002607,
-     "px": 77590.0,
-     "pnl_pct": 0.0,
-     "motivo": "Score 82",
-     "nombre": "Keyence",
-     "alg": "5.0"
-    },
     {
      "t": "2026-07-31",
      "tk": "AAPL",
@@ -1339,6 +1315,50 @@
      "motivo": "Trailing stop",
      "nombre": "Thermo Fisher",
      "alg": "5.0"
+    },
+    {
+     "t": "2026-12-01",
+     "tk": "SAN.PA",
+     "accion": "COMPRA",
+     "u": 1.0,
+     "px": 97.94999694824219,
+     "pnl_pct": 0.0,
+     "motivo": "Score 95",
+     "nombre": "Sanofi",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-01",
+     "tk": "COST",
+     "accion": "COMPRA",
+     "u": 0.251203,
+     "px": 1077.06005859375,
+     "pnl_pct": 0.0,
+     "motivo": "Score 86",
+     "nombre": "Costco",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-01",
+     "tk": "IBE.MC",
+     "accion": "COMPRA",
+     "u": 13.0,
+     "px": 23.510000228881836,
+     "pnl_pct": 0.0,
+     "motivo": "Score 86",
+     "nombre": "Iberdrola",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-01",
+     "tk": "LLY",
+     "accion": "COMPRA",
+     "u": 0.127887,
+     "px": 1376.93994140625,
+     "pnl_pct": 0.0,
+     "motivo": "Score 83",
+     "nombre": "Eli Lilly",
+     "alg": "5.0"
     }
    ],
    "historico": [
@@ -1965,14 +1985,20 @@
      958.83,
      308.41,
      1267.24
+    ],
+    [
+     "2026-12-01",
+     103.75,
+     1157.7,
+     1261.45
     ]
    ]
   },
   "completo": {
    "inicio": "2026-07-05 17:54",
-   "liquido": 619.7845710262136,
+   "liquido": 111.8355279841665,
    "aportado": 2000.0,
-   "pnlAcum": -680.8947202019056,
+   "pnlAcum": -683.8947202019056,
    "pos": {
     "PG": {
      "u": 1.0,
@@ -1988,43 +2014,25 @@
      "u": 0.449682,
      "pm": 582.0,
      "pmax": 586.7999877929688
+    },
+    "SAN.PA": {
+     "u": 1.0,
+     "pm": 97.94999694824219,
+     "pmax": 97.94999694824219
+    },
+    "LLY": {
+     "u": 0.124475,
+     "pm": 1376.93994140625,
+     "pmax": 1376.93994140625
+    },
+    "IBE.MC": {
+     "u": 10.0,
+     "pm": 23.510000228881836,
+     "pmax": 23.510000228881836
     }
    },
    "cooldown": {},
    "operaciones": [
-    {
-     "t": "2026-07-27",
-     "tk": "RTX",
-     "accion": "COMPRA",
-     "u": 1.0,
-     "px": 218.4199981689453,
-     "pnl_pct": 0.0,
-     "motivo": "Score 85",
-     "nombre": "RTX",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-07-30",
-     "tk": "LLY",
-     "accion": "VENTA",
-     "u": 0.175541,
-     "px": 1157.75244140625,
-     "pnl_pct": -1.57,
-     "motivo": "Trailing stop",
-     "nombre": "Eli Lilly",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-07-30",
-     "tk": "MU",
-     "accion": "COMPRA",
-     "u": 0.320884,
-     "px": 847.9000244140625,
-     "pnl_pct": 0.0,
-     "motivo": "Score 85",
-     "nombre": "Micron",
-     "alg": "5.0"
-    },
     {
      "t": "2026-07-31",
      "tk": "AAPL",
@@ -3311,6 +3319,39 @@
      "motivo": "Trailing stop",
      "nombre": "Medtronic",
      "alg": "5.0"
+    },
+    {
+     "t": "2026-12-01",
+     "tk": "SAN.PA",
+     "accion": "COMPRA",
+     "u": 1.0,
+     "px": 97.94999694824219,
+     "pnl_pct": 0.0,
+     "motivo": "Score 90",
+     "nombre": "Sanofi",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-01",
+     "tk": "LLY",
+     "accion": "COMPRA",
+     "u": 0.124475,
+     "px": 1376.93994140625,
+     "pnl_pct": 0.0,
+     "motivo": "Score 84",
+     "nombre": "Eli Lilly",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-01",
+     "tk": "IBE.MC",
+     "accion": "COMPRA",
+     "u": 10.0,
+     "px": 23.510000228881836,
+     "pnl_pct": 0.0,
+     "motivo": "Score 81",
+     "nombre": "Iberdrola",
+     "alg": "5.0"
     }
    ],
    "historico": [
@@ -3937,6 +3978,12 @@
      619.78,
      664.5,
      1284.28
+    ],
+    [
+     "2026-12-01",
+     111.84,
+     1167.19,
+     1279.03
     ]
    ]
   }
