@@ -3,68 +3,22 @@
  "carteras": {
   "puro": {
    "inicio": "2026-07-05 17:54",
-   "liquido": 536.7795879912271,
+   "liquido": 1140.6338622026674,
    "aportado": 2000.0,
-   "pnlAcum": -701.3231945559189,
+   "pnlAcum": -714.0849021182969,
    "pos": {
-    "PG": {
-     "u": 1.0,
-     "pm": 170.57000732421875,
-     "pmax": 177.0800018310547
-    },
     "SAN.PA": {
      "u": 1.0,
      "pm": 97.94999694824219,
      "pmax": 100.80000305175781
-    },
-    "COST": {
-     "u": 0.251203,
-     "pm": 1077.06005859375,
-     "pmax": 1096.72998046875
-    },
-    "LLY": {
-     "u": 0.127887,
-     "pm": 1376.93994140625,
-     "pmax": 1428.5400390625
     }
    },
    "cooldown": {
-    "IBE.MC": "2026-12-10"
+    "PG": "2026-12-14",
+    "COST": "2026-12-14",
+    "LLY": "2026-12-14"
    },
    "operaciones": [
-    {
-     "t": "2026-08-03",
-     "tk": "ABBV",
-     "accion": "VENTA",
-     "u": 1.0,
-     "px": 245.75250244140625,
-     "pnl_pct": -4.18,
-     "motivo": "Trailing stop",
-     "nombre": "AbbVie",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-08-03",
-     "tk": "GE",
-     "accion": "COMPRA",
-     "u": 0.835473,
-     "px": 364.6099853515625,
-     "pnl_pct": 0.0,
-     "motivo": "Score 83",
-     "nombre": "GE Aerospace",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-08-07",
-     "tk": "REP.MC",
-     "accion": "VENTA",
-     "u": 11.0,
-     "px": 25.25,
-     "pnl_pct": 4.73,
-     "motivo": "Trailing stop",
-     "nombre": "Repsol",
-     "alg": "5.0"
-    },
     {
      "t": "2026-08-07",
      "tk": "RTX",
@@ -1351,6 +1305,39 @@
      "motivo": "Trailing stop",
      "nombre": "Iberdrola",
      "alg": "5.0"
+    },
+    {
+     "t": "2026-12-14",
+     "tk": "PG",
+     "accion": "VENTA",
+     "u": 1.0,
+     "px": 172.72000122070312,
+     "pnl_pct": 1.26,
+     "motivo": "Trailing stop",
+     "nombre": "Procter & Gamble",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-14",
+     "tk": "COST",
+     "accion": "VENTA",
+     "u": 0.251203,
+     "px": 1036.56005859375,
+     "pnl_pct": -3.76,
+     "motivo": "Trailing stop",
+     "nombre": "Costco",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-14",
+     "tk": "LLY",
+     "accion": "VENTA",
+     "u": 0.127887,
+     "px": 1363.3499755859375,
+     "pnl_pct": -0.99,
+     "motivo": "Trailing stop",
+     "nombre": "Eli Lilly",
+     "alg": "5.0"
     }
    ],
    "historico": [
@@ -2031,25 +2018,21 @@
      536.78,
      714.1,
      1250.87
+    ],
+    [
+     "2026-12-14",
+     1140.63,
+     98.33,
+     1238.96
     ]
    ]
   },
   "completo": {
    "inicio": "2026-07-05 17:54",
-   "liquido": 342.00412188675443,
+   "liquido": 907.5946085522103,
    "aportado": 2000.0,
-   "pnlAcum": -688.5947285942395,
+   "pnlAcum": -686.8253465712293,
    "pos": {
-    "PG": {
-     "u": 1.0,
-     "pm": 170.57000732421875,
-     "pmax": 177.0800018310547
-    },
-    "MA": {
-     "u": 0.345293,
-     "pm": 644.1649780273438,
-     "pmax": 678.3099975585938
-    },
     "MUV2.DE": {
      "u": 0.449682,
      "pm": 582.0,
@@ -2059,50 +2042,14 @@
      "u": 1.0,
      "pm": 97.94999694824219,
      "pmax": 100.80000305175781
-    },
-    "LLY": {
-     "u": 0.124475,
-     "pm": 1376.93994140625,
-     "pmax": 1428.5400390625
     }
    },
    "cooldown": {
-    "IBE.MC": "2026-12-10"
+    "PG": "2026-12-14",
+    "MA": "2026-12-14",
+    "LLY": "2026-12-14"
    },
    "operaciones": [
-    {
-     "t": "2026-07-31",
-     "tk": "AMD",
-     "accion": "COMPRA",
-     "u": 0.209727,
-     "px": 489.9200134277344,
-     "pnl_pct": 0.0,
-     "motivo": "Score 83",
-     "nombre": "AMD",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-08-07",
-     "tk": "REP.MC",
-     "accion": "VENTA",
-     "u": 9.0,
-     "px": 25.25,
-     "pnl_pct": 4.73,
-     "motivo": "Trailing stop",
-     "nombre": "Repsol",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-08-07",
-     "tk": "ANET",
-     "accion": "COMPRA",
-     "u": 1.0,
-     "px": 193.4949951171875,
-     "pnl_pct": 0.0,
-     "motivo": "Score 90",
-     "nombre": "Arista Networks",
-     "alg": "5.0"
-    },
     {
      "t": "2026-08-19",
      "tk": "UCG.MI",
@@ -3389,6 +3336,39 @@
      "motivo": "Trailing stop",
      "nombre": "Iberdrola",
      "alg": "5.0"
+    },
+    {
+     "t": "2026-12-14",
+     "tk": "PG",
+     "accion": "VENTA",
+     "u": 1.0,
+     "px": 172.72000122070312,
+     "pnl_pct": 1.26,
+     "motivo": "Trailing stop",
+     "nombre": "Procter & Gamble",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-14",
+     "tk": "MA",
+     "accion": "VENTA",
+     "u": 0.345293,
+     "px": 656.6500244140625,
+     "pnl_pct": 1.94,
+     "motivo": "Trailing stop",
+     "nombre": "Mastercard",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-14",
+     "tk": "LLY",
+     "accion": "VENTA",
+     "u": 0.124475,
+     "px": 1363.3499755859375,
+     "pnl_pct": -0.99,
+     "motivo": "Trailing stop",
+     "nombre": "Eli Lilly",
+     "alg": "5.0"
     }
    ],
    "historico": [
@@ -4069,6 +4049,12 @@
      342.0,
      934.66,
      1276.66
+    ],
+    [
+     "2026-12-14",
+     907.59,
+     358.16,
+     1265.75
     ]
    ]
   }
