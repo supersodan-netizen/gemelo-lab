@@ -3,33 +3,14 @@
  "carteras": {
   "puro": {
    "inicio": "2026-07-05 17:54",
-   "liquido": 1140.6338622026674,
+   "liquido": 1237.116284031891,
    "aportado": 2000.0,
-   "pnlAcum": -714.0849021182969,
-   "pos": {
-    "SAN.PA": {
-     "u": 1.0,
-     "pm": 97.94999694824219,
-     "pmax": 100.80000305175781
-    }
-   },
+   "pnlAcum": -715.4548972354844,
+   "pos": {},
    "cooldown": {
-    "PG": "2026-12-14",
-    "COST": "2026-12-14",
-    "LLY": "2026-12-14"
+    "SAN.PA": "2026-12-16"
    },
    "operaciones": [
-    {
-     "t": "2026-08-07",
-     "tk": "RTX",
-     "accion": "COMPRA",
-     "u": 1.0,
-     "px": 221.3175048828125,
-     "pnl_pct": 0.0,
-     "motivo": "Score 89",
-     "nombre": "RTX",
-     "alg": "5.0"
-    },
     {
      "t": "2026-08-12",
      "tk": "GE",
@@ -1338,6 +1319,17 @@
      "motivo": "Trailing stop",
      "nombre": "Eli Lilly",
      "alg": "5.0"
+    },
+    {
+     "t": "2026-12-16",
+     "tk": "SAN.PA",
+     "accion": "VENTA",
+     "u": 1.0,
+     "px": 97.58000183105469,
+     "pnl_pct": -0.38,
+     "motivo": "Trailing stop",
+     "nombre": "Sanofi",
+     "alg": "5.0"
     }
    ],
    "historico": [
@@ -2030,54 +2022,26 @@
      1140.63,
      98.24,
      1238.87
+    ],
+    [
+     "2026-12-16",
+     1237.12,
+     0,
+     1237.12
     ]
    ]
   },
   "completo": {
    "inicio": "2026-07-05 17:54",
-   "liquido": 907.5946085522103,
+   "liquido": 1259.7683878542198,
    "aportado": 2000.0,
-   "pnlAcum": -686.8253465712293,
-   "pos": {
-    "MUV2.DE": {
-     "u": 0.449682,
-     "pm": 582.0,
-     "pmax": 586.7999877929688
-    },
-    "SAN.PA": {
-     "u": 1.0,
-     "pm": 97.94999694824219,
-     "pmax": 100.80000305175781
-    }
-   },
+   "pnlAcum": -693.9619599098523,
+   "pos": {},
    "cooldown": {
-    "PG": "2026-12-14",
-    "MA": "2026-12-14",
-    "LLY": "2026-12-14"
+    "MUV2.DE": "2026-12-16",
+    "SAN.PA": "2026-12-16"
    },
    "operaciones": [
-    {
-     "t": "2026-08-19",
-     "tk": "UCG.MI",
-     "accion": "VENTA",
-     "u": 4.0,
-     "px": 82.91999816894531,
-     "pnl_pct": 1.46,
-     "motivo": "Trailing stop",
-     "nombre": "UniCredit",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-08-19",
-     "tk": "MU",
-     "accion": "VENTA",
-     "u": 0.320884,
-     "px": 931.5900268554688,
-     "pnl_pct": 9.87,
-     "motivo": "Trailing stop",
-     "nombre": "Micron",
-     "alg": "5.0"
-    },
     {
      "t": "2026-08-19",
      "tk": "AMD",
@@ -3375,6 +3339,28 @@
      "motivo": "Trailing stop",
      "nombre": "Eli Lilly",
      "alg": "5.0"
+    },
+    {
+     "t": "2026-12-16",
+     "tk": "MUV2.DE",
+     "accion": "VENTA",
+     "u": 0.449682,
+     "px": 571.4000244140625,
+     "pnl_pct": -1.82,
+     "motivo": "Trailing stop",
+     "nombre": "Munich Re",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-16",
+     "tk": "SAN.PA",
+     "accion": "VENTA",
+     "u": 1.0,
+     "px": 97.58000183105469,
+     "pnl_pct": -0.38,
+     "motivo": "Trailing stop",
+     "nombre": "Sanofi",
+     "alg": "5.0"
     }
    ],
    "historico": [
@@ -4067,6 +4053,12 @@
      907.59,
      355.82,
      1263.41
+    ],
+    [
+     "2026-12-16",
+     1259.77,
+     0,
+     1259.77
     ]
    ]
   }
