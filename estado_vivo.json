@@ -3,78 +3,43 @@
  "carteras": {
   "puro": {
    "inicio": "2026-07-05 17:54",
-   "liquido": 1237.116284031891,
+   "liquido": 182.5204155296413,
    "aportado": 2000.0,
-   "pnlAcum": -715.4548972354844,
-   "pos": {},
+   "pnlAcum": -721.4548972354844,
+   "pos": {
+    "HAG.DE": {
+     "u": 1.0,
+     "pm": 96.19999694824219,
+     "pmax": 96.19999694824219
+    },
+    "SAAB-B.ST": {
+     "u": 0.283062,
+     "pm": 758.0999755859375,
+     "pmax": 758.0999755859375
+    },
+    "SAN.PA": {
+     "u": 2.0,
+     "pm": 100.80000305175781,
+     "pmax": 100.80000305175781
+    },
+    "ANET": {
+     "u": 0.426613,
+     "pm": 235.42999267578125,
+     "pmax": 235.42999267578125
+    },
+    "PLTR": {
+     "u": 0.607081,
+     "pm": 208.27960205078125,
+     "pmax": 208.27960205078125
+    },
+    "V": {
+     "u": 0.689905,
+     "pm": 446.84259033203125,
+     "pmax": 446.84259033203125
+    }
+   },
    "cooldown": {},
    "operaciones": [
-    {
-     "t": "2026-08-12",
-     "tk": "GE",
-     "accion": "VENTA",
-     "u": 0.835473,
-     "px": 365.8949890136719,
-     "pnl_pct": 0.35,
-     "motivo": "Trailing stop",
-     "nombre": "GE Aerospace",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-08-12",
-     "tk": "ANET",
-     "accion": "COMPRA",
-     "u": 1.0,
-     "px": 209.66000366210938,
-     "pnl_pct": 0.0,
-     "motivo": "Score 90",
-     "nombre": "Arista Networks",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-08-19",
-     "tk": "UCG.MI",
-     "accion": "VENTA",
-     "u": 2.0,
-     "px": 82.91999816894531,
-     "pnl_pct": 1.44,
-     "motivo": "Trailing stop",
-     "nombre": "UniCredit",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-08-19",
-     "tk": "6861.T",
-     "accion": "VENTA",
-     "u": 0.002607,
-     "px": 79650.0,
-     "pnl_pct": 2.65,
-     "motivo": "Trailing stop",
-     "nombre": "Keyence",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-08-19",
-     "tk": "ANET",
-     "accion": "VENTA",
-     "u": 1.0,
-     "px": 188.6199951171875,
-     "pnl_pct": -10.04,
-     "motivo": "Trailing stop",
-     "nombre": "Arista Networks",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-08-19",
-     "tk": "TMO",
-     "accion": "COMPRA",
-     "u": 0.381009,
-     "px": 615.5700073242188,
-     "pnl_pct": 0.0,
-     "motivo": "Score 94",
-     "nombre": "Thermo Fisher",
-     "alg": "5.0"
-    },
     {
      "t": "2026-08-19",
      "tk": "6857.T",
@@ -1328,6 +1293,72 @@
      "motivo": "Trailing stop",
      "nombre": "Sanofi",
      "alg": "5.0"
+    },
+    {
+     "t": "2026-12-24",
+     "tk": "HAG.DE",
+     "accion": "COMPRA",
+     "u": 1.0,
+     "px": 96.19999694824219,
+     "pnl_pct": 0.0,
+     "motivo": "Score 95",
+     "nombre": "Hensoldt",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-24",
+     "tk": "SAAB-B.ST",
+     "accion": "COMPRA",
+     "u": 0.283062,
+     "px": 758.0999755859375,
+     "pnl_pct": 0.0,
+     "motivo": "Score 95",
+     "nombre": "Saab",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-24",
+     "tk": "SAN.PA",
+     "accion": "COMPRA",
+     "u": 2.0,
+     "px": 100.80000305175781,
+     "pnl_pct": 0.0,
+     "motivo": "Score 92",
+     "nombre": "Sanofi",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-24",
+     "tk": "ANET",
+     "accion": "COMPRA",
+     "u": 0.426613,
+     "px": 235.42999267578125,
+     "pnl_pct": 0.0,
+     "motivo": "Score 88",
+     "nombre": "Arista Networks",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-24",
+     "tk": "PLTR",
+     "accion": "COMPRA",
+     "u": 0.607081,
+     "px": 208.27960205078125,
+     "pnl_pct": 0.0,
+     "motivo": "Score 86",
+     "nombre": "Palantir",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-24",
+     "tk": "V",
+     "accion": "COMPRA",
+     "u": 0.689905,
+     "px": 446.84259033203125,
+     "pnl_pct": 0.0,
+     "motivo": "Score 86",
+     "nombre": "Visa",
+     "alg": "5.0"
     }
    ],
    "historico": [
@@ -2056,83 +2087,54 @@
      1237.12,
      0,
      1237.12
+    ],
+    [
+     "2026-12-24",
+     182.52,
+     1047.55,
+     1230.07
     ]
    ]
   },
   "completo": {
    "inicio": "2026-07-05 17:54",
-   "liquido": 1259.7683878542198,
+   "liquido": 147.7440759372509,
    "aportado": 2000.0,
-   "pnlAcum": -693.9619599098523,
-   "pos": {},
+   "pnlAcum": -699.9619599098523,
+   "pos": {
+    "HO.PA": {
+     "u": 0.971679,
+     "pm": 283.1000061035156,
+     "pmax": 283.1000061035156
+    },
+    "HAG.DE": {
+     "u": 1.0,
+     "pm": 96.19999694824219,
+     "pmax": 96.19999694824219
+    },
+    "ANET": {
+     "u": 0.420693,
+     "pm": 235.42999267578125,
+     "pmax": 235.42999267578125
+    },
+    "SAN.PA": {
+     "u": 2.0,
+     "pm": 100.80000305175781,
+     "pmax": 100.80000305175781
+    },
+    "PLTR": {
+     "u": 0.598674,
+     "pm": 208.27960205078125,
+     "pmax": 208.27960205078125
+    },
+    "V": {
+     "u": 0.689956,
+     "pm": 446.84259033203125,
+     "pmax": 446.84259033203125
+    }
+   },
    "cooldown": {},
    "operaciones": [
-    {
-     "t": "2026-08-19",
-     "tk": "AMD",
-     "accion": "VENTA",
-     "u": 0.209727,
-     "px": 469.84991455078125,
-     "pnl_pct": -4.1,
-     "motivo": "Trailing stop",
-     "nombre": "AMD",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-08-19",
-     "tk": "ANET",
-     "accion": "VENTA",
-     "u": 1.0,
-     "px": 188.6199951171875,
-     "pnl_pct": -2.52,
-     "motivo": "Trailing stop",
-     "nombre": "Arista Networks",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-08-19",
-     "tk": "6857.T",
-     "accion": "COMPRA",
-     "u": 0.00272,
-     "px": 35020.0,
-     "pnl_pct": 0.0,
-     "motivo": "Score 91",
-     "nombre": "Advantest",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-08-19",
-     "tk": "TMO",
-     "accion": "COMPRA",
-     "u": 0.391029,
-     "px": 615.5700073242188,
-     "pnl_pct": 0.0,
-     "motivo": "Score 91",
-     "nombre": "Thermo Fisher",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-08-19",
-     "tk": "MRK",
-     "accion": "COMPRA",
-     "u": 1.0,
-     "px": 149.66000366210938,
-     "pnl_pct": 0.0,
-     "motivo": "Score 89",
-     "nombre": "Merck",
-     "alg": "5.0"
-    },
-    {
-     "t": "2026-08-19",
-     "tk": "BBVA.MC",
-     "accion": "COMPRA",
-     "u": 12.0,
-     "px": 24.790000915527344,
-     "pnl_pct": 0.0,
-     "motivo": "Score 87",
-     "nombre": "BBVA",
-     "alg": "5.0"
-    },
     {
      "t": "2026-08-19",
      "tk": "BAC",
@@ -3386,6 +3388,72 @@
      "motivo": "Trailing stop",
      "nombre": "Sanofi",
      "alg": "5.0"
+    },
+    {
+     "t": "2026-12-24",
+     "tk": "HO.PA",
+     "accion": "COMPRA",
+     "u": 0.971679,
+     "px": 283.1000061035156,
+     "pnl_pct": 0.0,
+     "motivo": "Score 92",
+     "nombre": "Thales",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-24",
+     "tk": "HAG.DE",
+     "accion": "COMPRA",
+     "u": 1.0,
+     "px": 96.19999694824219,
+     "pnl_pct": 0.0,
+     "motivo": "Score 90",
+     "nombre": "Hensoldt",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-24",
+     "tk": "ANET",
+     "accion": "COMPRA",
+     "u": 0.420693,
+     "px": 235.42999267578125,
+     "pnl_pct": 0.0,
+     "motivo": "Score 89",
+     "nombre": "Arista Networks",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-24",
+     "tk": "SAN.PA",
+     "accion": "COMPRA",
+     "u": 2.0,
+     "px": 100.80000305175781,
+     "pnl_pct": 0.0,
+     "motivo": "Score 87",
+     "nombre": "Sanofi",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-24",
+     "tk": "PLTR",
+     "accion": "COMPRA",
+     "u": 0.598674,
+     "px": 208.27960205078125,
+     "pnl_pct": 0.0,
+     "motivo": "Score 87",
+     "nombre": "Palantir",
+     "alg": "5.0"
+    },
+    {
+     "t": "2026-12-24",
+     "tk": "V",
+     "accion": "COMPRA",
+     "u": 0.689956,
+     "px": 446.84259033203125,
+     "pnl_pct": 0.0,
+     "motivo": "Score 86",
+     "nombre": "Visa",
+     "alg": "5.0"
     }
    ],
    "historico": [
@@ -4114,6 +4182,12 @@
      1259.77,
      0,
      1259.77
+    ],
+    [
+     "2026-12-24",
+     147.74,
+     1104.92,
+     1252.66
     ]
    ]
   }
